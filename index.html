@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Redefine your limits at Vortex Athletics. Experience luxury fitness with elite coaching, biometric optimization, and premium strength and recovery facilities. Join today.">
+  <meta name="keywords" content="luxury gym, premium fitness club, personal training, strength coaching, group fitness, athletic performance, recovery zone, Vortex Athletics">
+  <meta name="author" content="Vortex Athletics">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vortexathletics.com/">
+  <meta property="og:title" content="Vortex Athletics | Premium Luxury Fitness & Performance">
+  <meta property="og:description" content="Redefine your limits at Vortex Athletics. Experience luxury fitness with elite coaching, biometric optimization, and premium strength and recovery facilities.">
+  <meta property="og:image" content="https://vortexathletics.com/assets/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://vortexathletics.com/">
+  <meta property="twitter:title" content="Vortex Athletics | Premium Luxury Fitness">
+  <meta property="twitter:description" content="Redefine your limits at Vortex Athletics. Experience luxury fitness with elite coaching, biometric optimization, and premium strength and recovery facilities.">
+  <meta property="twitter:image" content="https://vortexathletics.com/assets/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  
+  <title>Vortex Athletics | Redefine Your Limits</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JSON-LD LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Vortex Athletics",
+    "image": "https://vortexathletics.com/assets/og-image.jpg",
+    "@id": "https://vortexathletics.com/#gym",
+    "url": "https://vortexathletics.com/",
+    "telephone": "+1-800-555-8968",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "742 Elite Performance Way",
+      "addressLocality": "Metro City",
+      "postalCode": "10001",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.7128,
+      "longitude": -74.0060
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/vortexathletics",
+      "https://www.instagram.com/vortexathletics",
+      "https://www.twitter.com/vortexathletics"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Cursor Glow Overlay (Desktop only) -->
+  <div class="cursor-glow" id="js-cursor-glow" aria-hidden="true"></div>
+
+  <!-- Branded Preloader -->
+  <div class="preloader" id="js-preloader">
+    <div class="preloader__container">
+      <div class="preloader__logo-wrapper">
+        <svg class="preloader__logo-svg" viewBox="0 0 100 100" aria-hidden="true">
+          <!-- Outer dynamic ring -->
+          <circle class="preloader__ring" cx="50" cy="50" r="45" />
+          <!-- Vortex "V" vector path -->
+          <path class="preloader__v-path" d="M30 35 L50 70 L70 35" />
+          <path class="preloader__a-path" d="M40 52 L50 35 L60 52" />
+        </svg>
+      </div>
+      <div class="preloader__brand-title">VORTEX</div>
+      <div class="preloader__brand-tagline">ATHLETICS</div>
+      <div class="preloader__bar-container">
+        <div class="preloader__progress-bar"></div>
+      </div>
+      <span class="preloader__text">Preparing your next workout...</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="js-scroll-progress" aria-hidden="true"></div>
+
+  <!-- Glassmorphic Sticky Header -->
+  <header class="header" id="js-header">
+    <div class="header__container container">
+      <a href="#hero" class="header__logo" aria-label="Vortex Athletics Home">
+        <span class="header__logo-icon">
+          <svg viewBox="0 0 100 100" width="32" height="32">
+            <path d="M25 35 L50 70 L75 35" fill="none" stroke="var(--color-accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M40 55 L50 38 L60 55" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="header__logo-text">VORTEX <span class="text-accent">//</span> ATHLETICS</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="header__nav" aria-label="Main Navigation">
+        <ul class="header__menu" id="js-nav-menu">
+          <li class="header__menu-item"><a href="#hero" class="header__menu-link active">Home</a></li>
+          <li class="header__menu-item"><a href="#why-us" class="header__menu-link">Why Us</a></li>
+          <li class="header__menu-item"><a href="#programmes" class="header__menu-link">Programmes</a></li>
+          <li class="header__menu-item"><a href="#goal-finder" class="header__menu-link">Goal Finder</a></li>
+          <li class="header__menu-item"><a href="#pricing" class="header__menu-link">Membership</a></li>
+          <li class="header__menu-item"><a href="#coaches" class="header__menu-link">Coaches</a></li>
+          <li class="header__menu-item"><a href="#faq" class="header__menu-link">FAQ</a></li>
+          <li class="header__menu-item"><a href="#contact" class="header__menu-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA and Hamburger -->
+      <div class="header__actions">
+        <a href="#pricing" class="btn btn--primary btn--magnetic header__cta-desktop" data-magnetic>Join Now</a>
+        <button class="header__toggle" id="js-nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="js-nav-menu">
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <!-- Animated Gradient Blobs -->
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <div class="hero__grid-overlay" aria-hidden="true"></div>
+
+      <div class="hero__container container">
+        <div class="hero__content">
+          <div class="hero__badge reveal-fade">
+            <span class="badge badge--volt">Elite Athletic Facility</span>
+          </div>
+          
+          <h1 class="hero__title reveal-fade-up">
+            REDEFINE <br>
+            <span class="text-gradient">YOUR LIMITS.</span>
+          </h1>
+          
+          <p class="hero__description reveal-fade-up">
+            Vortex Athletics merges biomechanically optimized training equipment, advanced performance tracking, and elite coaching to sculpt your ultimate physical self.
+          </p>
+
+          <div class="hero__actions reveal-fade-up">
+            <a href="#pricing" class="btn btn--primary btn--magnetic hero__btn" data-magnetic>
+              <span>Explore Memberships</span>
+              <span class="btn__shine"></span>
+            </a>
+            <a href="#goal-finder" class="btn btn--secondary btn--magnetic hero__btn" data-magnetic>
+              <span>Find Your Program</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal-fade-scale">
+          <!-- Glassmorphism Stats Cards Floating -->
+          <div class="card-glass hero__floating-card hero__floating-card--1">
+            <div class="hero__floating-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <div>
+              <div class="hero__floating-num text-accent" data-counter="5000">0</div>
+              <div class="hero__floating-lbl">Active Members</div>
+            </div>
+          </div>
+
+          <div class="card-glass hero__floating-card hero__floating-card--2">
+            <div class="hero__floating-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <div class="hero__floating-num" data-counter="24">0</div>
+              <div class="hero__floating-lbl">Access Hours</div>
+            </div>
+          </div>
+
+          <div class="card-glass hero__floating-card hero__floating-card--3">
+            <div class="hero__floating-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                <line x1="9" y1="3" x2="9" y2="21"/>
+                <line x1="15" y1="3" x2="15" y2="21"/>
+                <line x1="3" y1="9" x2="21" y2="9"/>
+                <line x1="3" y1="15" x2="21" y2="15"/>
+              </svg>
+            </div>
+            <div>
+              <div class="hero__floating-num" data-counter="120">0</div>
+              <div class="hero__floating-lbl">Weekly Classes</div>
+            </div>
+          </div>
+
+          <!-- Hero Image placeholder structure with refined visual gradient overlays -->
+          <div class="hero__image-wrapper">
+            <div class="hero__image-overlay"></div>
+            <!-- Standard premium vector-based mockup graphic representing motion and luxury fitness -->
+            <svg class="hero__svg-art" viewBox="0 0 500 600" width="100%" height="100%">
+              <defs>
+                <linearGradient id="gymGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#12181F" />
+                  <stop offset="100%" stop-color="#0B0F12" />
+                </linearGradient>
+                <linearGradient id="voltGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#CCFF00" />
+                  <stop offset="100%" stop-color="#A5CC00" />
+                </linearGradient>
+              </defs>
+              <rect width="500" height="600" fill="url(#gymGrad)" />
+              <circle cx="250" cy="300" r="180" stroke="rgba(255,255,255,0.02)" stroke-width="20" fill="none" />
+              <circle cx="250" cy="300" r="120" stroke="var(--color-accent)" stroke-width="2" stroke-dasharray="10, 15" fill="none" opacity="0.4" />
+              <!-- Graphic outline of dynamic abstract athlete -->
+              <path d="M150 480 Q 250 400 350 480" stroke="var(--color-accent)" stroke-width="4" fill="none" stroke-linecap="round" />
+              <path d="M180 430 Q 250 320 320 430" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.3" />
+              <path d="M210 380 Q 250 280 290 380" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.1" />
+              <circle cx="250" cy="220" r="40" fill="url(#voltGrad)" opacity="0.9" />
+              <circle cx="250" cy="220" r="50" stroke="var(--color-accent)" stroke-width="2" fill="none" opacity="0.3" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#why-us" class="hero__scroll-cue" aria-label="Scroll Down">
+        <span class="hero__scroll-mouse">
+          <span class="hero__scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- 2. Trusted By Section -->
+    <section class="trusted" id="trusted" aria-label="Brand Partnerships">
+      <div class="trusted__container container">
+        <p class="trusted__label text-center">TRUSTED BY ATHLETES & COACHES WORLDWIDE</p>
+        <div class="trusted__slider">
+          <div class="trusted__track">
+            <!-- Infinite sliding item loops -->
+            <div class="trusted__logo"><span>APEX BIO</span></div>
+            <div class="trusted__logo"><span>CORE GEAR</span></div>
+            <div class="trusted__logo"><span>HYPER FIT</span></div>
+            <div class="trusted__logo"><span>VALO ATHLETICS</span></div>
+            <div class="trusted__logo"><span>PRIME GEAR</span></div>
+            <div class="trusted__logo"><span>TITAN PERFORMANCE</span></div>
+            <!-- Duplicate for infinite track wrap -->
+            <div class="trusted__logo"><span>APEX BIO</span></div>
+            <div class="trusted__logo"><span>CORE GEAR</span></div>
+            <div class="trusted__logo"><span>HYPER FIT</span></div>
+            <div class="trusted__logo"><span>VALO ATHLETICS</span></div>
+            <div class="trusted__logo"><span>PRIME GEAR</span></div>
+            <div class="trusted__logo"><span>TITAN PERFORMANCE</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Statistics Highlight Section -->
+    <section class="stats" id="stats" aria-label="Gym Impact Statistics">
+      <div class="stats__glow" aria-hidden="true"></div>
+      <div class="stats__container container">
+        <div class="stats__grid">
+          <div class="stats__card reveal-slide-left">
+            <span class="stats__num text-accent" data-counter="99">0</span><span class="stats__plus text-accent">%</span>
+            <p class="stats__title">Success Rate</p>
+            <p class="stats__info">Members reaching custom physical goals within 180 days.</p>
+          </div>
+          
+          <div class="stats__card reveal-slide-left" style="transition-delay: 0.1s;">
+            <span class="stats__num" data-counter="45">0</span><span class="stats__plus">+</span>
+            <p class="stats__title">Elite Trainers</p>
+            <p class="stats__info">Physiotherapists, Olympic lifters, and certified nutritionists.</p>
+          </div>
+
+          <div class="stats__card reveal-slide-left" style="transition-delay: 0.2s;">
+            <span class="stats__num" data-counter="80">0</span><span class="stats__plus">K</span>
+            <p class="stats__title">Sq. Ft. Facility</p>
+            <p class="stats__info">Split across custom training, cardio, and bio-recovery zones.</p>
+          </div>
+
+          <div class="stats__card reveal-slide-left" style="transition-delay: 0.3s;">
+            <span class="stats__num" data-counter="15">0</span><span class="stats__plus">Min</span>
+            <p class="stats__title">Average Wait</p>
+            <p class="stats__info">Biometric capacity routing ensures machinery is always open.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why Choose Us Section (Staggered feature cards) -->
+    <section class="why-us" id="why-us" aria-labelledby="why-us-title">
+      <div class="container">
+        <div class="why-us__header">
+          <div class="why-us__sub text-accent">WHY CHOOSE VORTEX</div>
+          <h2 class="why-us__title" id="why-us-title">ENGINEERED FOR ELITE RESULTS.</h2>
+        </div>
+        
+        <div class="why-us__grid">
+          <!-- Card 1: Equipment -->
+          <div class="card-feature reveal-stagger">
+            <div class="card-feature__icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="6" y1="5" x2="6" y2="19"/>
+                <line x1="18" y1="5" x2="18" y2="19"/>
+                <rect x="2" y="9" width="4" height="6" rx="1"/>
+                <rect x="18" y="9" width="4" height="6" rx="1"/>
+                <line x1="6" y1="12" x2="18" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__heading">Biomechanical Equipment</h3>
+            <p class="card-feature__description">Custom customized weight stacks designed to match logical muscle force profiles, reducing joint stress and optimizing recruitment.</p>
+          </div>
+
+          <!-- Card 2: Certified Trainers -->
+          <div class="card-feature reveal-stagger">
+            <div class="card-feature__icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__heading">Certified Specialists</h3>
+            <p class="card-feature__description">Every trainer holds accredited degrees in kinesiology or sports biology, ensuring scientific workout mapping.</p>
+          </div>
+
+          <!-- Card 3: Personal Coaching -->
+          <div class="card-feature reveal-stagger">
+            <div class="card-feature__icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                <line x1="15" y1="9" x2="15.01" y2="9"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__heading">Personal Coaching</h3>
+            <p class="card-feature__description">Individualized tracking plans mapping sleep patterns, caloric thresholds, and mechanical execution metrics.</p>
+          </div>
+
+          <!-- Card 4: Nutrition Plans -->
+          <div class="card-feature reveal-stagger">
+            <div class="card-feature__icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__heading">Precision Nutrition</h3>
+            <p class="card-feature__description">Macro-nutrient splits and hydration strategies formulated dynamically around blood profiles and weekly caloric logs.</p>
+          </div>
+
+          <!-- Card 5: Recovery Zone -->
+          <div class="card-feature reveal-stagger">
+            <div class="card-feature__icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 14h6v8H4zM14 14h6v8h-6zM4 2h6v8H4zM14 2h6v8h-6z"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__heading">Bio-Recovery Labs</h3>
+            <p class="card-feature__description">Gain access to custom-built cryotherapy pools, compression suites, and infrared saunas to accelerate muscle healing.</p>
+          </div>
+
+          <!-- Card 6: Community Events -->
+          <div class="card-feature reveal-stagger">
+            <div class="card-feature__icon-container">
+              <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__heading">Community Events</h3>
+            <p class="card-feature__description">Seminars, outdoor challenges, and competitive fitness brackets to drive high-intensity peer inspiration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Training Programmes Section (Asymmetrical Grid) -->
+    <section class="programmes" id="programmes" aria-labelledby="programmes-title">
+      <div class="container">
+        <div class="programmes__header">
+          <div class="programmes__sub text-accent">OUR PROGRAMS</div>
+          <h2 class="programmes__title" id="programmes-title">SCIENTIFIC DISCIPLINES.</h2>
+        </div>
+
+        <div class="programmes__grid">
+          <!-- Card 1 (Strength - Large Asymmetrical Grid block) -->
+          <div class="programmes__card programmes__card--large reveal-slide-offset">
+            <div class="programmes__img-placeholder">
+              <svg viewBox="0 0 400 400" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <path d="M100 200 C 150 100, 250 100, 300 200 C 250 300, 150 300, 100 200" fill="none" stroke="var(--color-accent)" stroke-width="2" opacity="0.3" />
+                <circle cx="200" cy="200" r="60" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="5,5" opacity="0.5" />
+                <text x="50%" y="85%" dominant-baseline="middle" text-anchor="middle" fill="#94A3B8" font-size="14" font-family="var(--font-body)">ZONE A // STRENGTH</text>
+              </svg>
+            </div>
+            <div class="programmes__info">
+              <span class="badge badge--volt">Biometrics Tracking</span>
+              <h3 class="programmes__name">Strength & Hypertrophy</h3>
+              <p class="programmes__desc">Target absolute load thresholds and neurological muscle recruiting. Ideal for building solid power indexes and skeletal mass.</p>
+              <a href="#contact" class="programmes__link">Inquire Program &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Card 2 (Fat Loss) -->
+          <div class="programmes__card reveal-slide-offset" style="transition-delay: 0.1s;">
+            <div class="programmes__img-placeholder">
+              <svg viewBox="0 0 400 300" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <line x1="50" y1="150" x2="350" y2="150" stroke="var(--color-accent)" stroke-width="2" opacity="0.4" />
+                <polyline points="100,200 150,100 200,220 250,80 300,180" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5" />
+              </svg>
+            </div>
+            <div class="programmes__info">
+              <span class="badge">Conditioning</span>
+              <h3 class="programmes__name">Metabolic Conditioning</h3>
+              <p class="programmes__desc">Maximize EPOC curves using structured energy system training splits.</p>
+              <a href="#contact" class="programmes__link">Inquire Program &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Card 3 (HIIT) -->
+          <div class="programmes__card reveal-slide-offset" style="transition-delay: 0.2s;">
+            <div class="programmes__img-placeholder">
+              <svg viewBox="0 0 400 300" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <circle cx="200" cy="150" r="70" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-dasharray="1, 8" />
+              </svg>
+            </div>
+            <div class="programmes__info">
+              <span class="badge">High Intensity</span>
+              <h3 class="programmes__name">Vortex HIIT Circuits</h3>
+              <p class="programmes__desc">Short bursts of max output utilizing recovery telemetry calculations.</p>
+              <a href="#contact" class="programmes__link">Inquire Program &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Card 4 (Functional) -->
+          <div class="programmes__card reveal-slide-offset" style="transition-delay: 0.3s;">
+            <div class="programmes__img-placeholder">
+              <svg viewBox="0 0 400 300" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <polygon points="200,50 320,250 80,250" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.2" />
+                <polygon points="200,80 290,230 110,230" fill="none" stroke="var(--color-accent)" stroke-width="2" opacity="0.5" />
+              </svg>
+            </div>
+            <div class="programmes__info">
+              <span class="badge">Mobility</span>
+              <h3 class="programmes__name">Athletic Movement</h3>
+              <p class="programmes__desc">Focus on tri-planar mechanics, deceleration force loads, and joint agility foundations.</p>
+              <a href="#contact" class="programmes__link">Inquire Program &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Card 5 (Yoga - Asymmetric layout item) -->
+          <div class="programmes__card programmes__card--large reveal-slide-offset" style="transition-delay: 0.4s;">
+            <div class="programmes__img-placeholder">
+              <svg viewBox="0 0 400 400" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <circle cx="200" cy="200" r="100" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="3" />
+                <circle cx="200" cy="200" r="80" fill="none" stroke="var(--color-accent)" stroke-width="1" opacity="0.3" />
+                <path d="M120 200 Q 200 80 280 200" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.4" />
+                <text x="50%" y="85%" dominant-baseline="middle" text-anchor="middle" fill="#94A3B8" font-size="14" font-family="var(--font-body)">ZONE Y // RECOVERY</text>
+              </svg>
+            </div>
+            <div class="programmes__info">
+              <span class="badge">Restoration</span>
+              <h3 class="programmes__name">Flow & Recovery Yoga</h3>
+              <p class="programmes__desc">Integrative breathing techniques and deep fascial release structures designed to downregulate the central nervous system after high-intensity stress loading.</p>
+              <a href="#contact" class="programmes__link">Inquire Program &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Training Goal Finder Section -->
+    <section class="goal-finder" id="goal-finder" aria-labelledby="goal-finder-title">
+      <div class="container">
+        <div class="goal-finder__grid">
+          <!-- Form controls on the left -->
+          <div class="goal-finder__controls reveal-split">
+            <span class="text-accent font-display uppercase tracking-wider">FITNESS METRICS</span>
+            <h2 class="goal-finder__title" id="goal-finder-title">FIND YOUR TARGET.</h2>
+            <p class="goal-finder__desc">Input your profile parameters below. Our training matrix will dynamically calculate your recommended program, optimal pricing tier, and baseline weekly strategy.</p>
+
+            <form class="goal-finder__form" id="js-goal-finder-form" onsubmit="return false;">
+              <!-- Option Set 1: Goals -->
+              <div class="form-group">
+                <label class="form-group__label">1. Primary Target</label>
+                <div class="form-group__options">
+                  <label class="option-button">
+                    <input type="radio" name="goal" value="muscle" checked>
+                    <span class="option-button__box">Build Muscle</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="goal" value="fat">
+                    <span class="option-button__box">Lose Fat</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="goal" value="fitness">
+                    <span class="option-button__box">Improve Fitness</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="goal" value="athletic">
+                    <span class="option-button__box">Athletic Performance</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Option Set 2: Experience Levels -->
+              <div class="form-group">
+                <label class="form-group__label">2. Experience Level</label>
+                <div class="form-group__options">
+                  <label class="option-button">
+                    <input type="radio" name="level" value="beginner" checked>
+                    <span class="option-button__box">Beginner</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="level" value="intermediate">
+                    <span class="option-button__box">Intermediate</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="level" value="advanced">
+                    <span class="option-button__box">Advanced</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Option Set 3: Days per week -->
+              <div class="form-group">
+                <label class="form-group__label">3. Weekly Frequency Commitment</label>
+                <div class="form-group__options">
+                  <label class="option-button">
+                    <input type="radio" name="days" value="2-3" checked>
+                    <span class="option-button__box">2–3 Days</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="days" value="4-5">
+                    <span class="option-button__box">4–5 Days</span>
+                  </label>
+                  <label class="option-button">
+                    <input type="radio" name="days" value="6+">
+                    <span class="option-button__box">6+ Days</span>
+                  </label>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Dynamic Output panel on the right -->
+          <div class="goal-finder__output reveal-split">
+            <div class="card-glass goal-finder__card">
+              <!-- Initial state placeholder -->
+              <div class="goal-finder__state goal-finder__state--empty" id="js-gf-empty" style="display: none;">
+                <svg viewBox="0 0 24 24" width="48" height="48" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" fill="none">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+                <p>Awaiting profile selections...</p>
+              </div>
+
+              <!-- Recommendation state container -->
+              <div class="goal-finder__state goal-finder__state--results" id="js-gf-results">
+                <div class="goal-finder__results-badge">
+                  <span class="badge badge--volt">VORTEX FIT-ALGORITHM VERIFIED</span>
+                </div>
+                
+                <h3 class="goal-finder__output-heading">Your Performance Formula</h3>
+                
+                <div class="goal-finder__matrix-item">
+                  <span class="goal-finder__label">Recommended Program</span>
+                  <div class="goal-finder__value text-accent" id="js-recommendation-program">Strength & Hypertrophy Focus</div>
+                </div>
+
+                <div class="goal-finder__matrix-item">
+                  <span class="goal-finder__label">Suggested Membership Tier</span>
+                  <div class="goal-finder__value" id="js-recommendation-membership">Elite Membership</div>
+                </div>
+
+                <div class="goal-finder__matrix-item">
+                  <span class="goal-finder__label">Weekly Training Recommendation</span>
+                  <div class="goal-finder__details" id="js-recommendation-strategy">
+                    3-Day Full Body linear progression mapping core barbell compound sets and targeted recovery.
+                  </div>
+                </div>
+
+                <div class="goal-finder__motivation">
+                  <p class="goal-finder__quote-text" id="js-recommendation-motivation">
+                    "Consistent strength builds structural integrity. Begin with biomechanics, then layer load parameters."
+                  </p>
+                </div>
+
+                <a href="#pricing" class="btn btn--primary btn--magnetic w-full text-center" id="js-gf-action-btn" data-magnetic>
+                  <span>Select Membership Tier</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Membership Pricing Section -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="pricing__header text-center">
+          <span class="text-accent font-display uppercase tracking-wider">INVEST IN YOURSELF</span>
+          <h2 class="pricing__title" id="pricing-title">ELITE ACCESS TIERS.</h2>
+          <p class="pricing__desc">Choose a billing configuration and gain immediate entry to our modern fitness facilities.</p>
+          
+          <!-- Period Toggle -->
+          <div class="pricing__toggle-container">
+            <span class="pricing__toggle-label">Monthly</span>
+            <button class="pricing__toggle-btn" id="js-pricing-toggle" aria-label="Toggle annual and monthly pricing">
+              <span class="pricing__toggle-switch"></span>
+            </button>
+            <span class="pricing__toggle-label">Annual <span class="pricing__save-badge">Save 20%</span></span>
+          </div>
+        </div>
+
+        <div class="pricing__grid">
+          <!-- Tier 1: Starter -->
+          <div class="card-pricing reveal-scale">
+            <div class="card-pricing__header">
+              <h3 class="card-pricing__name">Starter</h3>
+              <p class="card-pricing__desc">Essential baseline physical access.</p>
+              <div class="card-pricing__price-wrapper">
+                <span class="card-pricing__currency">$</span>
+                <span class="card-pricing__price" data-monthly="99" data-yearly="79">99</span>
+                <span class="card-pricing__period">/mo</span>
+              </div>
+            </div>
+            <ul class="card-pricing__features">
+              <li>General gym floor access</li>
+              <li>Basic metric tracking app</li>
+              <li>Locker room access</li>
+              <li>24/7 Access</li>
+              <li class="disabled">Private biomechanical coaching</li>
+              <li class="disabled">Cryotherapy & recovery access</li>
+              <li class="disabled">Tailored nutrition splits</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary w-full text-center">Get Started</a>
+          </div>
+
+          <!-- Tier 2: Pro (HIGHLIGHTED) -->
+          <div class="card-pricing card-pricing--highlighted reveal-scale">
+            <div class="card-pricing__accent-line" aria-hidden="true"></div>
+            <div class="card-pricing__popular-badge">RECOMMENDED</div>
+            
+            <div class="card-pricing__header">
+              <h3 class="card-pricing__name">Pro</h3>
+              <p class="card-pricing__desc">Full access + programmatic training support.</p>
+              <div class="card-pricing__price-wrapper">
+                <span class="card-pricing__currency">$</span>
+                <span class="card-pricing__price" data-monthly="189" data-yearly="149">189</span>
+                <span class="card-pricing__period">/mo</span>
+              </div>
+            </div>
+            <ul class="card-pricing__features">
+              <li>General gym floor access</li>
+              <li>Advanced metric tracking + profile</li>
+              <li>Locker room + steam room</li>
+              <li>24/7 Access</li>
+              <li>1x Biomechanical coach consult / month</li>
+              <li>Cryotherapy zone entry (3x / month)</li>
+              <li class="disabled">Tailored nutrition splits</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary w-full text-center">Select Pro Access</a>
+          </div>
+
+          <!-- Tier 3: Elite -->
+          <div class="card-pricing reveal-scale">
+            <div class="card-pricing__header">
+              <h3 class="card-pricing__name">Elite</h3>
+              <p class="card-pricing__desc">Ultimate scientific wellness optimization.</p>
+              <div class="card-pricing__price-wrapper">
+                <span class="card-pricing__currency">$</span>
+                <span class="card-pricing__price" data-monthly="299" data-yearly="239">299</span>
+                <span class="card-pricing__period">/mo</span>
+              </div>
+            </div>
+            <ul class="card-pricing__features">
+              <li>Unlimited biomechanical tracking</li>
+              <li>Personal biometric routing sensors</li>
+              <li>VIP lounge & steam rooms</li>
+              <li>24/7 Access</li>
+              <li>Unlimited biomechanical coach consults</li>
+              <li>Unlimited cryo & recovery lab entry</li>
+              <li>Custom macro-nutrient nutrition splits</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary w-full text-center">Choose Elite Level</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Meet the Coaches Section -->
+    <section class="coaches" id="coaches" aria-labelledby="coaches-title">
+      <div class="container">
+        <div class="coaches__header">
+          <div class="coaches__sub text-accent font-display uppercase tracking-wider">ELITE SCIENTISTS</div>
+          <h2 class="coaches__title" id="coaches-title">VORTEX SPECIALISTS.</h2>
+        </div>
+
+        <div class="coaches__grid">
+          <!-- Coach 1 -->
+          <div class="coaches__card reveal-stagger">
+            <div class="coaches__image-container">
+              <svg viewBox="0 0 300 400" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <circle cx="150" cy="180" r="60" fill="none" stroke="var(--color-accent)" stroke-width="2" opacity="0.3" />
+                <path d="M80 320 Q 150 240 220 320" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.5" />
+                <line x1="50" y1="50" x2="250" y2="350" stroke="#FFFFFF" stroke-width="0.5" opacity="0.05" />
+              </svg>
+              <!-- Dynamic Details on hover -->
+              <div class="coaches__overlay">
+                <span class="coaches__spec">Olympic Weightlifting</span>
+                <span class="coaches__exp">8+ Years Experience</span>
+              </div>
+            </div>
+            <div class="coaches__info">
+              <h3 class="coaches__name">Marcus Vance</h3>
+              <p class="coaches__role">Head of Strength & Conditioning</p>
+              <div class="coaches__socials">
+                <a href="#" aria-label="Marcus Vance Instagram" class="coaches__social-btn">IG</a>
+                <a href="#" aria-label="Marcus Vance Twitter" class="coaches__social-btn">TW</a>
+                <a href="#" aria-label="Marcus Vance LinkedIn" class="coaches__social-btn">LN</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coach 2 -->
+          <div class="coaches__card reveal-stagger">
+            <div class="coaches__image-container">
+              <svg viewBox="0 0 300 400" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <polygon points="150,100 210,220 90,220" fill="none" stroke="var(--color-accent)" stroke-width="2" opacity="0.3" />
+                <path d="M80 320 Q 150 240 220 320" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.5" />
+                <circle cx="150" cy="160" r="10" fill="#FFFFFF" opacity="0.2" />
+              </svg>
+              <div class="coaches__overlay">
+                <span class="coaches__spec">Kinetic Movement Systems</span>
+                <span class="coaches__exp">6+ Years Experience</span>
+              </div>
+            </div>
+            <div class="coaches__info">
+              <h3 class="coaches__name">Elena Rostova</h3>
+              <p class="coaches__role">Biomechanics Specialist</p>
+              <div class="coaches__socials">
+                <a href="#" aria-label="Elena Rostova Instagram" class="coaches__social-btn">IG</a>
+                <a href="#" aria-label="Elena Rostova Twitter" class="coaches__social-btn">TW</a>
+                <a href="#" aria-label="Elena Rostova LinkedIn" class="coaches__social-btn">LN</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coach 3 -->
+          <div class="coaches__card reveal-stagger">
+            <div class="coaches__image-container">
+              <svg viewBox="0 0 300 400" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <line x1="50" y1="200" x2="250" y2="200" stroke="var(--color-accent)" stroke-width="2" opacity="0.3" />
+                <line x1="150" y1="100" x2="150" y2="300" stroke="var(--color-accent)" stroke-width="2" opacity="0.3" />
+                <circle cx="150" cy="200" r="40" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.4" />
+              </svg>
+              <div class="coaches__overlay">
+                <span class="coaches__spec">Sports Nutrition PhD</span>
+                <span class="coaches__exp">10+ Years Experience</span>
+              </div>
+            </div>
+            <div class="coaches__info">
+              <h3 class="coaches__name">Dr. Aris Thorne</h3>
+              <p class="coaches__role">Human Performance Lead</p>
+              <div class="coaches__socials">
+                <a href="#" aria-label="Dr. Aris Thorne Instagram" class="coaches__social-btn">IG</a>
+                <a href="#" aria-label="Dr. Aris Thorne Twitter" class="coaches__social-btn">TW</a>
+                <a href="#" aria-label="Dr. Aris Thorne LinkedIn" class="coaches__social-btn">LN</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Testimonials Section -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="testimonials__header text-center">
+          <span class="text-accent font-display uppercase tracking-wider">SUCCESS STORIES</span>
+          <h2 class="testimonials__title" id="testimonials-title">MEMBER PATHWAYS.</h2>
+        </div>
+
+        <div class="testimonials__carousel-wrapper reveal-horizontal">
+          <div class="testimonials__carousel" id="js-testimonials-carousel">
+            <!-- Testimonial 1 -->
+            <div class="testimonials__slide active">
+              <div class="testimonials__card">
+                <div class="testimonials__rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9733;
+                </div>
+                <blockquote class="testimonials__quote">
+                  "The biomechanical machinery here completely changed how I perform squats. I had constant knee strain at my standard commercial gym, but the force tracking guides here keep my form exact. Vortex is in a league of its own."
+                </blockquote>
+                <div class="testimonials__author">
+                  <div class="testimonials__author-avatar">
+                    <svg viewBox="0 0 64 64" width="48" height="48">
+                      <rect width="64" height="64" fill="#0B0F12" />
+                      <circle cx="32" cy="24" r="12" fill="var(--color-accent)" opacity="0.5" />
+                      <path d="M12 52 Q 32 38 52 52" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <cite class="testimonials__author-name">David Jenkins</cite>
+                    <span class="testimonials__author-meta">Member since 2024</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonials__slide">
+              <div class="testimonials__card">
+                <div class="testimonials__rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9733;
+                </div>
+                <blockquote class="testimonials__quote">
+                  "Under Elena's supervision, my mobility indexes improved by 40% in two months. The cryo chambers and recovery suites mean I can train hard multiple times a week without soreness slowing me down."
+                </blockquote>
+                <div class="testimonials__author">
+                  <div class="testimonials__author-avatar">
+                    <svg viewBox="0 0 64 64" width="48" height="48">
+                      <rect width="64" height="64" fill="#0B0F12" />
+                      <circle cx="32" cy="24" r="12" fill="var(--color-accent)" opacity="0.8" />
+                      <path d="M12 52 Q 32 38 52 52" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <cite class="testimonials__author-name">Sarah Lindqvist</cite>
+                    <span class="testimonials__author-meta">Competitive Powerlifter</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonials__slide">
+              <div class="testimonials__card">
+                <div class="testimonials__rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9733;
+                </div>
+                <blockquote class="testimonials__quote">
+                  "The nutrition logs mapped directly to my metabolic conditioning program helped me drop 15lbs of fat while keeping my bench press numbers clean. It is fully scientific, no guesswork."
+                </blockquote>
+                <div class="testimonials__author">
+                  <div class="testimonials__author-avatar">
+                    <svg viewBox="0 0 64 64" width="48" height="48">
+                      <rect width="64" height="64" fill="#0B0F12" />
+                      <circle cx="32" cy="24" r="12" fill="#FFFFFF" opacity="0.2" />
+                      <path d="M12 52 Q 32 38 52 52" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <cite class="testimonials__author-name">Jameson Chen</cite>
+                    <span class="testimonials__author-meta">Entrepreneur</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="testimonials__controls">
+            <button class="testimonials__control-btn" id="js-test-prev" aria-label="Previous Testimonial">&larr;</button>
+            <div class="testimonials__dots" id="js-testimonials-dots"></div>
+            <button class="testimonials__control-btn" id="js-test-next" aria-label="Next Testimonial">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Gallery Section -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="gallery__header">
+          <div class="gallery__sub text-accent font-display uppercase tracking-wider">VISUAL ECOSYSTEM</div>
+          <h2 class="gallery__title" id="gallery-title">THE ATMOSPHERE.</h2>
+        </div>
+
+        <div class="gallery__grid">
+          <!-- Block 1: Strength equipment -->
+          <div class="gallery__item reveal-masonry">
+            <svg viewBox="0 0 350 350" class="gallery__svg">
+              <rect width="100%" height="100%" fill="#12181F"/>
+              <line x1="50" y1="50" x2="300" y2="300" stroke="var(--color-accent)" stroke-width="1" opacity="0.2"/>
+              <circle cx="175" cy="175" r="80" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="12,12" opacity="0.2"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="var(--font-display)">[ STRENGTH EQUIPMENT ]</text>
+            </svg>
+            <div class="gallery__caption">Biomechanically Optimized Strength Floor</div>
+          </div>
+
+          <!-- Block 2: Functional training -->
+          <div class="gallery__item reveal-masonry" style="transition-delay: 0.1s;">
+            <svg viewBox="0 0 350 250" class="gallery__svg">
+              <rect width="100%" height="100%" fill="#12181F"/>
+              <path d="M50 125 L 175 50 L 300 125 L 175 200 Z" fill="none" stroke="var(--color-accent)" stroke-width="1.5" opacity="0.3"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="var(--font-display)">[ FUNCTIONAL ZONE ]</text>
+            </svg>
+            <div class="gallery__caption">Functional Conditioning Fields</div>
+          </div>
+
+          <!-- Block 3: Group classes -->
+          <div class="gallery__item reveal-masonry" style="transition-delay: 0.2s;">
+            <svg viewBox="0 0 350 450" class="gallery__svg">
+              <rect width="100%" height="100%" fill="#12181F"/>
+              <circle cx="175" cy="225" r="100" fill="none" stroke="var(--color-accent)" stroke-width="1" opacity="0.1"/>
+              <circle cx="175" cy="225" r="70" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.2"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="var(--font-display)">[ GROUP CIRCUITS ]</text>
+            </svg>
+            <div class="gallery__caption">High Intensity Group Studios</div>
+          </div>
+
+          <!-- Block 4: Personal coaching -->
+          <div class="gallery__item reveal-masonry" style="transition-delay: 0.3s;">
+            <svg viewBox="0 0 350 350" class="gallery__svg">
+              <rect width="100%" height="100%" fill="#12181F"/>
+              <path d="M50 50 H 300 V 300 H 50 Z" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.1"/>
+              <circle cx="175" cy="175" r="40" fill="var(--color-accent)" opacity="0.2"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="var(--font-display)">[ BIO COACHING ]</text>
+            </svg>
+            <div class="gallery__caption">1-on-1 Performance Telemetry Guidance</div>
+          </div>
+
+          <!-- Block 5: Recovery zone -->
+          <div class="gallery__item reveal-masonry" style="transition-delay: 0.4s;">
+            <svg viewBox="0 0 350 250" class="gallery__svg">
+              <rect width="100%" height="100%" fill="#12181F"/>
+              <rect x="75" y="50" width="200" height="150" fill="none" stroke="var(--color-accent)" stroke-width="1.5" stroke-dasharray="8,8" opacity="0.3"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="var(--font-display)">[ RECOVERY ZONE ]</text>
+            </svg>
+            <div class="gallery__caption">Cryotherapy & Hydration Chambers</div>
+          </div>
+
+          <!-- Block 6: Nutrition area -->
+          <div class="gallery__item reveal-masonry" style="transition-delay: 0.5s;">
+            <svg viewBox="0 0 350 350" class="gallery__svg">
+              <rect width="100%" height="100%" fill="#12181F"/>
+              <line x1="50" y1="50" x2="300" y2="50" stroke="#FFFFFF" stroke-width="2" opacity="0.2"/>
+              <line x1="50" y1="300" x2="300" y2="300" stroke="#FFFFFF" stroke-width="2" opacity="0.2"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="var(--font-display)">[ NUTRITION BAR ]</text>
+            </svg>
+            <div class="gallery__caption">Custom Macro Beverage Station</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ Section (Accordion) -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq__header text-center">
+          <span class="text-accent font-display uppercase tracking-wider">QUESTIONS</span>
+          <h2 class="faq__title" id="faq-title">FREQUENT QUERIES.</h2>
+        </div>
+
+        <div class="faq__list">
+          <!-- FAQ 1 -->
+          <div class="faq__item">
+            <button class="faq__trigger" id="faq-trig-1" aria-expanded="false" aria-controls="faq-panel-1">
+              <span class="faq__question">Can I test the facilities before committing to a membership?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel" id="faq-panel-1" role="region" aria-labelledby="faq-trig-1">
+              <div class="faq__content">
+                Yes, we offer complimentary biomechanical assessments and a 1-day facility pass for local residents. You can schedule your session by filling out our contact form or calling our front desk directly.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq__item">
+            <button class="faq__trigger" id="faq-trig-2" aria-expanded="false" aria-controls="faq-panel-2">
+              <span class="faq__question">What makes the "biomechanically optimized" equipment different?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel" id="faq-panel-2" role="region" aria-labelledby="faq-trig-2">
+              <div class="faq__content">
+                Standard gym machinery has static cable pathways that stress joints at critical extension angles. Vortex equipment utilizes custom cam outlines matching human power curves, overloading muscles where they are strongest while protecting joints at their weakest limits.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq__item">
+            <button class="faq__trigger" id="faq-trig-3" aria-expanded="false" aria-controls="faq-panel-3">
+              <span class="faq__question">How are monthly trainer check-ins tracked?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel" id="faq-panel-3" role="region" aria-labelledby="faq-trig-3">
+              <div class="faq__content">
+                For our Pro and Elite tiers, you receive RFID biometric wristbands. These track load parameters, reps, speeds, and rest durations. During your monthly consult, our trainers analyze this telemetry to adjust muscle and dietary cycles.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq__item">
+            <button class="faq__trigger" id="faq-trig-4" aria-expanded="false" aria-controls="faq-panel-4">
+              <span class="faq__question">Can I freeze or cancel my membership at any time?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel" id="faq-panel-4" role="region" aria-labelledby="faq-trig-4">
+              <div class="faq__content">
+                Monthly memberships can be frozen for up to 60 days per calendar year. Cancellations require a simple 10-day notice prior to the billing cycle. Annual memberships can be transferred or frozen for up to 90 days.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq__item">
+            <button class="faq__trigger" id="faq-trig-5" aria-expanded="false" aria-controls="faq-panel-5">
+              <span class="faq__question">Are there group training options available?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel" id="faq-panel-5" role="region" aria-labelledby="faq-trig-5">
+              <div class="faq__content">
+                Yes, our weekly schedule features 120+ structured classes. These range from high-intensity conditioning circuits to CNS-restoring flow and recovery yoga. Access is dependent on your membership tier.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Contact + Newsletter Section (Split Layout) -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__grid">
+          <!-- Column 1: Contact details + Form -->
+          <div class="contact__left reveal-split">
+            <span class="text-accent font-display uppercase tracking-wider">GET IN TOUCH</span>
+            <h2 class="contact__title" id="contact-title">START YOUR EVOLUTION.</h2>
+            <p class="contact__desc">Fill out your parameters below and our concierge team will reach out within 12 hours.</p>
+
+            <form class="contact__form" id="js-contact-form" novalidate>
+              <div class="contact__input-group">
+                <label for="contact-name" class="contact__label">Full Name</label>
+                <input type="text" id="contact-name" name="name" class="input-field" placeholder="John Doe" required>
+                <span class="contact__error" id="js-error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="contact__input-group">
+                <label for="contact-email" class="contact__label">Email Address</label>
+                <input type="email" id="contact-email" name="email" class="input-field" placeholder="john@example.com" required>
+                <span class="contact__error" id="js-error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="contact__input-group">
+                <label for="contact-message" class="contact__label">Desired Goal / Message</label>
+                <textarea id="contact-message" name="message" class="input-field input-field--textarea" placeholder="Tell us what you're training for..." required></textarea>
+                <span class="contact__error" id="js-error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--magnetic w-full text-center" data-magnetic>
+                <span>Submit Request</span>
+              </button>
+
+              <div class="contact__inline-success" id="js-contact-success" role="alert" style="display: none;">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="var(--color-accent)" stroke-width="2" fill="none" style="margin-right: 12px; flex-shrink: 0;">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Request logged successfully! Our team will call you shortly.</span>
+              </div>
+            </form>
+          </div>
+
+          <!-- Column 2: Newsletter + Custom Map placeholder -->
+          <div class="contact__right reveal-split">
+            <!-- Newsletter block -->
+            <div class="card-glass newsletter">
+              <h3 class="newsletter__title">VORTEX TRANSMISSIONS</h3>
+              <p class="newsletter__desc">Get scientific training articles, performance breakdowns, and special event announcements.</p>
+              
+              <form class="newsletter__form" id="js-newsletter-form" novalidate>
+                <div class="newsletter__input-wrapper">
+                  <input type="email" id="newsletter-email" name="email" class="input-field" placeholder="your.email@domain.com" aria-label="Newsletter Email Address" required>
+                  <button type="submit" class="btn btn--primary newsletter__btn" aria-label="Subscribe to newsletter">
+                    &rarr;
+                  </button>
+                </div>
+                <span class="contact__error" id="js-error-newsletter" aria-live="polite"></span>
+                <p class="newsletter__success" id="js-newsletter-success" style="display: none;" role="alert">Subscribed! Check your inbox for your first protocol.</p>
+              </form>
+            </div>
+
+            <!-- Custom designed maps graphic placeholder -->
+            <div class="contact__map-wrapper">
+              <div class="contact__map-overlay">
+                <div class="contact__info-box card-glass">
+                  <p class="contact__info-line">
+                    <strong>Vortex HQ</strong><br>
+                    742 Elite Performance Way<br>
+                    Metro City, NY 10001
+                  </p>
+                  <p class="contact__info-line">
+                    <strong>P:</strong> +1-800-555-8968<br>
+                    <strong>E:</strong> join@vortexathletics.com
+                  </p>
+                </div>
+              </div>
+              <svg class="contact__map-svg" viewBox="0 0 400 250" width="100%" height="100%">
+                <rect width="100%" height="100%" fill="#12181F" />
+                <!-- Grid map paths -->
+                <path d="M 0,50 L 400,50 M 0,100 L 400,100 M 0,150 L 400,150 M 0,200 L 400,200" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+                <path d="M 50,0 L 50,250 M 100,0 L 100,250 M 150,0 L 150,250 M 200,0 L 200,250 M 250,0 L 250,250 M 300,0 L 300,250 M 350,0 L 350,250" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+                <!-- Highlighted main roads -->
+                <path d="M 0,80 Q 200,90 400,120" stroke="rgba(255,255,255,0.06)" stroke-width="4" fill="none" />
+                <path d="M 180,0 Q 200,120 220,250" stroke="rgba(255,255,255,0.06)" stroke-width="6" fill="none" />
+                <!-- Location indicator pulse -->
+                <circle cx="202" cy="100" r="16" fill="var(--color-accent)" opacity="0.15" class="map-pulse-1" />
+                <circle cx="202" cy="100" r="8" fill="var(--color-accent)" opacity="0.4" class="map-pulse-2" />
+                <circle cx="202" cy="100" r="3" fill="var(--color-accent)" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo" aria-label="Vortex Athletics Home">
+            <span class="footer__logo-text">VORTEX <span class="text-accent">//</span> ATHLETICS</span>
+          </a>
+          <p class="footer__about">Premium biomechanical fitness optimization and recovery systems. Designed for athletes refusing average limits.</p>
+        </div>
+
+        <div class="footer__nav-group">
+          <h4 class="footer__nav-title">Navigation</h4>
+          <ul class="footer__nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#programmes">Programmes</a></li>
+            <li><a href="#goal-finder">Goal Finder</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__nav-group">
+          <h4 class="footer__nav-title">Company</h4>
+          <ul class="footer__nav-list">
+            <li><a href="#pricing">Pricing Plans</a></li>
+            <li><a href="#coaches">Elite Coaches</a></li>
+            <li><a href="#faq">FAQ Queries</a></li>
+            <li><a href="#contact">Inquire Access</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__nav-group">
+          <h4 class="footer__nav-title">Connect</h4>
+          <ul class="footer__nav-list">
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Twitter / X</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Vortex Athletics. All rights reserved. Redefine Your Limits.</p>
+        <div class="footer__policies">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Back-to-Top button -->
+    <button class="back-to-top" id="js-back-to-top" aria-label="Scroll to top of page">
+      &uarr;
+    </button>
+  </footer>
+
+  <!-- Core Javascript -->
+  <script src="script.js"></script>
+</body>
+</html>
